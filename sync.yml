@@ -25,6 +25,7 @@ group:
       bakito/docs-gen
       bakito/emoji
       bakito/kubexporter
+      bakito/kube-metrics
       bakito/toolbox
       bakito/volumio-tui
 
